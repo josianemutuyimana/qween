@@ -1,0 +1,6 @@
+name: my_project
+description: A sample Dart project
+dependencies:
+  http: ^0.13.3
+environment:
+  sdk: ^3.0.0
